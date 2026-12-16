@@ -1,0 +1,25 @@
+{
+  "comunidade": "Rede Horizonte (exemplo fictício)",
+  "membros": [
+    {"nome": "Ana", "oferece": [{"item": "Aulas de violão", "horas": 2}],
+     "precisa": [{"item": "Conserto de bicicleta", "horas": 1}]},
+    {"nome": "Beto", "oferece": [{"item": "Conserto de bicicleta", "horas": 3}],
+     "precisa": [{"item": "Aulas de violão", "horas": 2}]},
+    {"nome": "Cida", "oferece": [{"item": "Costura e reparos", "horas": 4}],
+     "precisa": [{"item": "Poda do quintal", "horas": 2}]},
+    {"nome": "Davi", "oferece": [{"item": "Poda do quintal", "horas": 2}],
+     "precisa": [{"item": "Costura e reparos", "horas": 1}]}
+  ],
+  "banco_tempo": [
+    {"membro": "Ana", "deu": 6, "recebeu": 2},
+    {"membro": "Beto", "deu": 3, "recebeu": 5},
+    {"membro": "Cida", "deu": 8, "recebeu": 8},
+    {"membro": "Davi", "deu": 1, "recebeu": 3}
+  ],
+  "compras_coletivas": [
+    {"item": "Café em grãos 10 kg", "custo_total": 300.0,
+     "participantes": ["Ana", "Beto", "Cida"]},
+    {"item": "Ferramentas compartilhadas", "custo_total": 100.0,
+     "participantes": ["Ana", "Beto", "Davi"]}
+  ]
+}
